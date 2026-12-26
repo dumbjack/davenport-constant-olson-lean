@@ -1,0 +1,27 @@
+schema_version: "0.4"
+title: "Olson's Theorems on the Davenport Constant for p-Groups and Rank-Two Abelian Groups"
+description: >
+  Lean 4 formalization by Gemini Neon of Olson's 1969 theorems on the Davenport constant
+  (DavenportConstantRankThree.davenport_constant_rank_three.variants.prime_power and
+  DavenportConstantRankThree.davenport_constant_rank_three.variants.rank_two from
+  google-deepmind/formal-conjectures): exact Davenport constant for rank-three finite abelian
+  p-groups via group algebra nilpotency over F_p, and for all rank-two finite abelian groups
+  via the short zero-sum constant eta(Z/pZ × Z/pZ) <= 3p - 2 and prime-factor induction.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/Paper/DavenportConstantRankThree.lean"
+  theorems:
+    - "DavenportConstantRankThree.davenport_constant_rank_three.variants.prime_power"
+    - "DavenportConstantRankThree.davenport_constant_rank_three.variants.rank_two"
+references:
+  - "J. E. Olson, A combinatorial problem on finite Abelian groups, I, J. Number Theory 1(1) (1969), 8–10."
+  - "J. E. Olson, A combinatorial problem on finite Abelian groups, II, J. Number Theory 1(2) (1969), 195–199."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
