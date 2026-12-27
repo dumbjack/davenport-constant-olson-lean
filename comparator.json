@@ -5,5 +5,10 @@
     "DavenportConstantRankThree.davenport_constant_rank_three.variants.prime_power",
     "DavenportConstantRankThree.davenport_constant_rank_three.variants.rank_two"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }
